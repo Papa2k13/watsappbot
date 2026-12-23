@@ -1,0 +1,16 @@
+EMOXX WEB PANEL — QUICK RENDER DEPLOY
+
+1) Extract ZIP.
+2) Upload the CONTENTS of EMOXX-WEB-PANEL to a PRIVATE GitHub repo.
+3) Ensure package.json, server.mjs, bot-core.mjs and render.yaml are in repo root.
+4) Render -> New -> Blueprint -> connect repo -> Apply.
+5) Set ADMIN_PASSWORD in Render Environment (12+ chars, unique).
+6) Deploy. Open the Render URL and log in.
+
+Persistent disk:
+- Mount path: /var/data
+- DATA_DIR=/var/data/data
+- AUTH_DIR=/var/data/auth
+Without persistent storage, WhatsApp session files may disappear after a restart/redeploy.
+
+Never upload .env, auth/, data/, or node_modules/ to GitHub.
